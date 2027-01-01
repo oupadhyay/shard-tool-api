@@ -1,5 +1,9 @@
 # shard-tool-api
 
+> **Status: concluded.** This crate was split out of
+> [Shard](https://github.com/oupadhyay/shard-v2), whose active development ended
+> in October 2026. It gets no more features, dependency updates or security fixes.
+
 `shard-tool-api` is the smallest shared Rust boundary in the Shard project. It
 contains provider-neutral tool definitions and borrowed invocation inputs used
 by the desktop host, provider transports, MCP adapters, and portable tool
